@@ -11,16 +11,16 @@
     </padding>
    <Pane prefHeight="430.0" prefWidth="458.0">
       <children>
-         <Rectangle fx:id="rec" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="138.0" stroke="BLACK" strokeType="INSIDE" width="95.0" x="180.0" y="10.0" />
-         <Circle fx:id="circulo" centerX="25.0" centerY="25.0" fill="DODGERBLUE" layoutX="60.0" layoutY="52.0" radius="74.0" stroke="BLACK" strokeType="INSIDE" />
-         <Rectangle fx:id="cuadrado" arcHeight="5.0" arcWidth="5.0" fill="DODGERBLUE" height="120.0" stroke="BLACK" strokeType="INSIDE" width="120.0" x="320.0" y="15.0" />
+         <Rectangle fx:id="rec" arcHeight="5.0" arcWidth="5.0" fill="#4ca9ad" height="138.0" stroke="BLACK" strokeType="INSIDE" width="95.0" x="180.0" y="10.0" />
+         <Circle fx:id="circulo" centerX="25.0" centerY="25.0" fill="#accc8d" layoutX="60.0" layoutY="52.0" radius="74.0" stroke="BLACK" strokeType="INSIDE" />
+         <Rectangle fx:id="cuadrado" arcHeight="5.0" arcWidth="5.0" fill="#9592b5" height="120.0" stroke="BLACK" strokeType="INSIDE" width="120.0" x="320.0" y="15.0" />
          <TextField fx:id="campo1" layoutX="24.0" layoutY="204.0" text="radio/base/lado" />
          <TextField fx:id="campo2" layoutX="24.0" layoutY="256.0" text="altura, solo rectángulo" />
          <TextField fx:id="resultado" layoutX="24.0" layoutY="296.0" text="resultado" />
-         <Button layoutX="309.0" layoutY="179.0" mnemonicParsing="false" text="Button" />
-         <Button layoutX="309.0" layoutY="217.0" mnemonicParsing="false" text="Button" />
-         <Button layoutX="309.0" layoutY="256.0" mnemonicParsing="false" text="Button" />
-         <Button layoutX="309.0" layoutY="296.0" mnemonicParsing="false" text="Button" />
+         <Button layoutX="309.0" layoutY="179.0" mnemonicParsing="false" onAction="#onCirculo" text="Mostrar Circulo" />
+         <Button layoutX="309.0" layoutY="217.0" mnemonicParsing="false" onAction="#onRec" text="Mostrar rectangulo" />
+         <Button layoutX="309.0" layoutY="256.0" mnemonicParsing="false" onAction="#onCuadrado" text="Mostrar Cuadrado" />
+         <Button layoutX="309.0" layoutY="296.0" mnemonicParsing="false" onAction="#onCalcular" text="Calcular" />
          <TextField fx:id="mensajeError" layoutX="24.0" layoutY="336.0" text="Error" />
       </children>
    </Pane>

@@ -31,6 +31,34 @@ public class HelloController {
 
     private String figuraActual = "";
 
+    protected void onCirculo(){
+
+        circulo.setVisible(true);
+    }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 }

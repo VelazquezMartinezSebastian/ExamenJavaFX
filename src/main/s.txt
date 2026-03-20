@@ -8,28 +8,7 @@ import javafx.scene.shape.Rectangle;
 
 public class HelloController {
 
-    @FXML
-    private TextField campo1;
 
-    @FXML
-    private TextField campo2;
-
-    @FXML
-    private TextField resultado;
-
-    @FXML
-    private Label mensajeError;
-
-    @FXML
-    private Circle circulo;
-
-    @FXML
-    private Rectangle rectangulo;
-
-    @FXML
-    private Rectangle cuadrado;
-
-    private String figuraActual = "";
 
     // Mostrar Círculo
     @FXML
